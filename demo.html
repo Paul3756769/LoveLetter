@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starfield Test Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      color: white;
+    }
+    .demo-content {
+      height: 200vh; /* Long page to test fixed scrolling */
+      padding: 50px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 500px;
+      margin-bottom: 50vh;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="demo-content">
+    <div class="card">
+      <h2>Starfield Test</h2>
+      <p>Scroll down to verify that the starfield stays fixed in the background!</p>
+    </div>
+    <div class="card">
+      <h2>Scrolled Content</h2>
+      <p>The stars remain stationary and twinkling behind the content.</p>
+    </div>
+  </div>
+
+  <!-- Include your starfield component -->
+  <script src="starfield.js"></script>
+
+</body>
+</html>
