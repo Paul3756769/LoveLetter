@@ -1,0 +1,65 @@
+{
+  "name": "Paul",
+  "title": "Mein Steckbrief 💕✨",
+  "illustration": "🕊️✨",
+  "photo": {
+    "src": "images/chess.jpg",
+    "alt": "Mein Foto",
+    "fallback": "https://via.placeholder.com/210x250/1a1829/f3b1dc?text=Dein+Foto+hier"
+  },
+  "basicInfo": [
+    { "label": "Alter", "value": "26" },
+    { "label": "Wohnort", "value": "Leipzig" },
+    { "label": "Beruf/Studium", "value": "Physik (Master)" },
+    { "label": "Größe", "value": "179cm" },
+    { "label": "Präferenz", "value": "Frauen, Männer" }
+  ],
+  "about": {
+    "title": "Über mich",
+    "items": [
+      { "label": "Drei Wörter, die mich beschreiben", "value": "Liebevoll, verrückt, begeisterungsfähig" },
+      { "label": "Mein Humor ist eher", "value": "(selbst)ironisch, reddit-coded" },
+      { "label": "Das mache ich gerne in meiner Freizeit", "value": "Neue Dinge lernen, Debattieren, random coding projects, Pokemon VGC, mit Freunden herumblödeln" },
+      { "label": "Damit kann man mich glücklich machen", "value": "Ein warmes Lächeln, Tauben auf meinem Fensterbrett, gemeinsam herumalbern oder über interessante wissenschaftliche Themen reden." },
+      { "label": "Das kann ich gar nicht", "value": "Alles, was eine geordnete Vorgehensweise erfordert. Laborarbeit. Aufräumen. Langfristige Planung." },
+      { "label": "Mein größter Green Flag", "value": "I never judge. I always try to understand." },
+      { "label": "Eine kleine Red Flag", "value": "Tendenz zum People Pleasing" },
+      { "label": "Spontan oder geplant?", "value": "Eher spontan. Planung ist auch toll, setzt aber Disziplin voraus, die mir manchmal fehlt :)" },
+      { "label": "Kaffee, Tee, Matcha oder Energy?", "value": "Monster Energy" }
+    ]
+  },
+  "dating": {
+    "title": "Dating & Persönlichkeit",
+    "items": [
+      { "label": "Ich suche", "value": "Offenheit und Verletzlichkeit. Über alles reden können und genauso in stiller Zweisamkeit verweilen können. Eine Beziehung, die von Wärme, Verständnis und Treue geprägt ist." },
+      { "label": "Perfektes Date", "value": "Sterne schauen ✨" },
+      { "label": "Was mir wichtig ist", "value": "Dass ich ich selbst sein kann, und du das auch kannst." },
+      { "label": "Was ich attraktiv finde", "value": "Wenn du Leidenschaften hast, für die du brennst. Und wenn du dich für meine Nerd-Themen erwärmen kannst. Wenn du reflektiert bist, emotional intelligent. Wenn du das Gute in Menschen siehst." },
+      { "label": "Meine Love Language", "value": "Words of affirmation, quality time, kuscheln" },
+      { "label": "Introvertiert oder Extrovertiert?", "value": "Meine Freunde sagen, ich sei extrovertiert geworden. Im Herzen introvertiert." },
+      { "label": "Erste Nachricht an mich", "value": "Frag mich, was meine Lieblingsinterpretation der Quantenmechanik ist :)" }
+    ]
+  },
+  "favorites": {
+    "title": "Favorites",
+    "items": [
+      { "label": "Lieblingsessen", "value": "Eierkuchen mit Apfelmus" },
+      { "label": "Lieblingsmusik", "value": "Frühe Romantik, insbesondere Beethovens Klaviersonaten. Ansonsten Trap, Deutschrap und Paula Hartmann :)" },
+      { "label": "Lieblingsfilm / -serie", "value": "Harry Potter, Sherlock" },
+      { "label": "Lieblingsort", "value": "Das 9. Obergeschoss im Paulinum. Ostseestrand bei Nacht und Sternen" },
+      { "label": "Lieblingsdrink", "value": "Monster Energy Ultra White" },
+      { "label": "Lieblingseissorte", "value": "Joghurt" }
+    ]
+  },
+  "funFacts": {
+    "title": "Fun Facts",
+    "items": [
+      { "label": "Unnützes Talent", "value": "Ich bin ganz gut in competitive pokemon" },
+      { "label": "Peinlichste Story", "value": "Nach meiner ersten Prüfung war ich so convinced, dass ich durchgefallen war, dass ich direkt zur Nachprüfung gegangen bin. Turns out: Ich habe die Erstprüfung bestanden, bin aber durch die Nachprüfung gefallen :)" },
+      { "label": "Mein Most Random Fact", "value": "Am Ende des Ordovizium gab es das zweitgrößte Massenaussterben der Erdgeschichte. Es gab einen plötzlichen Klimaumschwung, dessen Ursache bis heute nicht geklärt ist. Offenbar war die Ozonschicht plötzlich zusammengebrochen. Einige Forscher vermuten, die Erde sei von einem Gammablitz getroffen worden." },
+      { "label": "Etwas, das viele über mich nicht wissen", "value": "Ich mag die Barbie-Filme." },
+      { "label": "Wenn ich ein Tier wäre", "value": "Dackel 🐶" }
+    ]
+  },
+  "wishButton": "Wünsch dir was! ⭐"
+}
